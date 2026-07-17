@@ -21,7 +21,7 @@ RUN set -eux; \
     apk add --no-cache \
         bash jq curl wget tini \
         ca-certificates tzdata \
-        cups cups-client cups-filters cups-libs cups-pdf \
+        cups cups-client cups-filters cups-libs \
         ghostscript ghostscript-fonts \
         poppler-utils \
         avahi avahi-libs avahi-tools \
