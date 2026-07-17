@@ -1,5 +1,5 @@
 {
-  "name": "CUPS Add-on",
-  "url": "https://github.com/KevinLWorthington/cups-addon",
-  "maintainer": "KevinLWorthington (fork of Lexorius)"
+  "name": "Lexorius CUPS Add-on",
+  "url": "https://github.com/Lexorius/cups-addon",
+  "maintainer": "Lexorius (fork of Andrea Restello)"
 }
